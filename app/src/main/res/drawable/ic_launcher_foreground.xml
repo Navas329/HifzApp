@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Open book with a crescent: simple original icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- left page -->
+    <path
+        android:fillColor="#F4E9C8"
+        android:pathData="M54,74 C46,69 38,68 30,69 L30,44 C38,43 46,44 54,49 Z" />
+    <!-- right page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,74 C62,69 70,68 78,69 L78,44 C70,43 62,44 54,49 Z" />
+    <!-- crescent -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M58,26 A10,10 0 1,0 58,42 A8,8 0 1,1 58,26 Z" />
+</vector>
